@@ -3,6 +3,7 @@
   "short_name": "Школа котят",
   "description": "Игра для изучения таблицы умножения",
   "lang": "ru",
+  "id": "/sad-cvetov/umnozhenie/",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",

@@ -16,6 +16,7 @@ for f in ['icon-192.png','icon-512.png']: shutil.copy(d/'assets'/f,pw/f)
   "short_name": "Школа котят",
   "description": "Игра для изучения таблицы умножения",
   "lang": "ru",
+  "id": "/sad-cvetov/umnozhenie/",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
